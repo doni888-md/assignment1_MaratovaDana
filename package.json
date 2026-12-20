@@ -1,21 +1,19 @@
 {
   "name": "assignment1_maratovadana",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Songs API in pure Node.js",
+  "main": "src/server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/doni888-md/assignment1_MaratovaDana.git"
   },
   "keywords": [],
-  "author": "",
+  "author": "Dana Maratova",
   "license": "ISC",
   "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/doni888-md/assignment1_MaratovaDana/issues"
-  },
-  "homepage": "https://github.com/doni888-md/assignment1_MaratovaDana#readme"
+  "dependencies": {}
 }
